@@ -47,7 +47,7 @@ const projects = [
       "Built data pipeline for continuous financial data retrieval",
       "Implemented real-time AI training and backtesting",
     ],
-    githubLink: "https://github.com/jaydooroo/public_dqn_training.git",
+    githubLink: "https://github.com/jaydooroo/dqn-ai-trading-research",
   },
   {
     title: "Video Subtitling Platform",
